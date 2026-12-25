@@ -1,8 +1,8 @@
 {
   "name": "agent-toolbox-mcp",
-  "version": "1.1.0",
+  "version": "1.2.0",
   "homepage": "https://csndrdre.github.io/agent-toolbox-mcp/",
-  "description": "Zero-dependency MCP stdio server giving Claude Desktop, Cursor, Windsurf, and AI agents instant access to 45 deterministic x402 v2 micro-tools (data, fintech, web/DNS, security, Web3, RAG).",
+  "description": "Zero-dependency MCP 2025-03-26 stdio server & Agent Skill giving Claude Desktop, Cursor, Windsurf, and AI agents instant access to 45 deterministic x402 v2 micro-tools + 12-tool free sandbox.",
   "type": "module",
   "bin": {
     "agent-toolbox-mcp": "./bin/agent-toolbox-mcp.mjs"
@@ -11,6 +11,8 @@
     "bin/",
     "src/",
     "README.md",
+    "SKILL.md",
+    "SECURITY.md",
     "LICENSE"
   ],
   "scripts": {
@@ -20,6 +22,7 @@
   "keywords": [
     "mcp",
     "model-context-protocol",
+    "streamable-http",
     "x402",
     "usdc",
     "base",
@@ -27,6 +30,7 @@
     "ai-agents",
     "claude-desktop",
     "cursor",
+    "agent-skill",
     "developer-tools"
   ],
   "license": "MIT",

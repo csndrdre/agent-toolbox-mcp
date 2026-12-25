@@ -44,15 +44,19 @@ function startMcp(env = {}) {
   return { proc, call, close: () => proc.kill() };
 }
 
-test("MCP stdio server initializes, lists all 46 tools, handles 402 and API key calls", async () => {
-  // Local mock server simulating 402 paywall + authenticated 200 response
+test("MCP 2025-03-26 stdio server exposes 47 annotated tools, resources, prompts, free demo, 402 & unified key", async () => {
   const server = http.createServer((req, res) => {
+    if (req.url === "/v1/demo/run") {
+      res.writeHead(200, { "Content-Type": "application/json" });
+      res.end(JSON.stringify({ valid: true, demo: true }));
+      return;
+    }
     if (req.headers["x-api-key"] === "test-key-123") {
       res.writeHead(200, { "Content-Type": "application/json" });
       res.end(JSON.stringify({ valid: true, data: { ok: true } }));
       return;
     }
-    const offer = { x402Version: 2, error: "Payment Required", accepts: [{ network: "eip155:8453", amount: "10000" }] };
+    const offer = { x402Version: 2, error: "Payment Required", accepts: [{ network: "eip155:8453", amount: "5000" }] };
     res.writeHead(402, {
       "Content-Type": "application/json",
       "PAYMENT-REQUIRED": Buffer.from(JSON.stringify(offer)).toString("base64"),
@@ -64,19 +68,36 @@ test("MCP stdio server initializes, lists all 46 tools, handles 402 and API key 
   const port = server.address().port;
   const mockBase = `http://127.0.0.1:${port}`;
 
-  // Test 1: Unauthenticated -> initialize, list 46 tools, list_payment_options, and 402 pass-through
   const mcp1 = startMcp({ AGENT_TOOLBOX_BASE_URL: mockBase, AGENT_TOOLBOX_API_KEY: "", AGENT_SUITE_API_KEY: "" });
   try {
-    const init = await mcp1.call(1, "initialize", { protocolVersion: "2024-11-05", capabilities: {}, clientInfo: { name: "test", version: "1.0" } });
+    const init = await mcp1.call(1, "initialize", { protocolVersion: "2025-03-26", capabilities: {}, clientInfo: { name: "test", version: "1.0" } });
     assert.equal(init.result.serverInfo.name, "agent-toolbox-mcp");
+    assert.equal(init.result.protocolVersion, "2025-03-26");
+    assert.ok(init.result.capabilities.resources);
+    assert.ok(init.result.capabilities.prompts);
 
     const list = await mcp1.call(2, "tools/list");
-    assert.equal(list.result.tools.length, 46);
+    assert.equal(list.result.tools.length, 47);
+    assert.ok(list.result.tools.every((t) => t.annotations && t.annotations.readOnlyHint === true && t.annotations.destructiveHint === false));
 
-    const payInfo = await mcp1.call(3, "tools/call", { name: "list_payment_options", arguments: {} });
+    const resList = await mcp1.call(3, "resources/list");
+    assert.equal(resList.result.resources.length, 3);
+    const resRead = await mcp1.call(4, "resources/read", { uri: "toolbox://remote-mcp" });
+    assert.ok(resRead.result.contents[0].text.includes("/mcp"));
+
+    const prList = await mcp1.call(5, "prompts/list");
+    assert.equal(prList.result.prompts.length, 3);
+    const prGet = await mcp1.call(6, "prompts/get", { name: "guard_and_repair_llm_output", arguments: { raw_text: "{a:1,}" } });
+    assert.ok(prGet.result.messages[0].content.text.includes("json_repair"));
+
+    const demo = await mcp1.call(7, "tools/call", { name: "demo_try_tool", arguments: { tool: "json-repair", payload: { raw_text: "{a:1,}" } } });
+    assert.ok(!demo.result.isError);
+    assert.equal(demo.result.structuredContent.demo, true);
+
+    const payInfo = await mcp1.call(8, "tools/call", { name: "list_payment_options", arguments: {} });
     assert.ok(payInfo.result.content[0].text.includes("0xAe2FA2aFd29b4d080BcA71D19e956931be45d136"));
 
-    const r402 = await mcp1.call(4, "tools/call", { name: "json_repair", arguments: { raw_text: "{a:1}" } });
+    const r402 = await mcp1.call(9, "tools/call", { name: "json_repair", arguments: { raw_text: "{a:1}" } });
     assert.equal(r402.result.isError, true);
     const body402 = JSON.parse(r402.result.content[0].text);
     assert.equal(body402.status, 402);
@@ -85,12 +106,11 @@ test("MCP stdio server initializes, lists all 46 tools, handles 402 and API key 
     mcp1.close();
   }
 
-  // Test 2: Authenticated with API key -> 200 OK
-  const mcp2 = startMcp({ AGENT_TOOLBOX_BASE_URL: mockBase, AGENT_TOOLBOX_API_KEY: "test-key-123" });
+  const mcp2 = startMcp({ AGENT_TOOLBOX_BASE_URL: mockBase, AGENT_SUITE_API_KEY: "test-key-123" });
   try {
     const ok = await mcp2.call(1, "tools/call", { name: "json_repair", arguments: { raw_text: "{a:1}" } });
     assert.ok(!ok.result.isError);
-    assert.equal(JSON.parse(ok.result.content[0].text).valid, true);
+    assert.equal(ok.result.structuredContent.valid, true);
   } finally {
     mcp2.close();
     server.close();

@@ -337,25 +337,43 @@
 
     <section id="mcp">
       <div class="sec-head">
-        <h2>Connect All 45 Tools to Claude Desktop, Cursor &amp; Antigravity in 10 Seconds</h2>
-        <p>Zero-dependency Node.js 18+ MCP server (`npx -y github:csndrdre/agent-toolbox-mcp`). Paste your single unified key into <code>AGENT_SUITE_API_KEY</code>.</p>
+        <h2>Connect All 45 Tools to Claude, Cursor &amp; VS Code in 10 Seconds</h2>
+        <p>Use our <strong>zero-install hosted Streamable HTTP <code>/mcp</code></strong> endpoints OR our zero-dependency Node.js <code>stdio</code> MCP server (MCP <code>2025-03-26</code>: tool annotations, resources, prompts &amp; 12-tool free sandbox).</p>
       </div>
-      <div class="box">
-        <div style="display:flex;justify-content:space-between;align-items:center;margin-bottom:10px;gap:8px;flex-wrap:wrap;">
-          <strong><code>claude_desktop_config.json</code> / Cursor MCP Config</strong>
-          <button class="btn btn-sec" style="padding:7px 12px;font-size:0.82rem;" onclick="copyText(document.getElementById('mcpSnippet').textContent, this)">Copy Config JSON</button>
+      <div class="rail-grid">
+        <div class="box">
+          <div style="display:flex;justify-content:space-between;align-items:center;margin-bottom:10px;gap:8px;flex-wrap:wrap;">
+            <strong>Option A: Zero-Install Remote Streamable HTTP (<code>/mcp</code>)</strong>
+            <button class="btn btn-sec" style="padding:7px 12px;font-size:0.82rem;" onclick="copyText(document.getElementById('remoteMcpSnippet').textContent, this)">Copy Command</button>
+          </div>
+          <pre id="remoteMcpSnippet">claude mcp add --transport http agent-toolbox https://agent-toolbox-api.onrender.com/mcp
+claude mcp add --transport http csv-doctor https://csv-doctor-api-trib.onrender.com/mcp
+claude mcp add --transport http page2md https://page2md-api.onrender.com/mcp
+claude mcp add --transport http data-forge https://agent-data-forge-api.onrender.com/mcp
+claude mcp add --transport http logstruct https://logstruct-api.onrender.com/mcp</pre>
+          <p style="color:var(--muted);font-size:0.84rem;margin:10px 0 0;">Discovery &amp; free <code>demo_*</code> tools work with zero auth; pass <code>Authorization: Bearer YOUR_KEY</code> or x402 v2 <code>PAYMENT-SIGNATURE</code> (failed calls are never charged).</p>
         </div>
-        <pre id="mcpSnippet">{
+        <div class="box">
+          <div style="display:flex;justify-content:space-between;align-items:center;margin-bottom:10px;gap:8px;flex-wrap:wrap;">
+            <strong>Option B: All 45 Tools via Local <code>stdio</code> MCP</strong>
+            <div style="display:flex;gap:6px;flex-wrap:wrap;">
+              <a class="btn btn-sec" style="padding:6px 10px;font-size:0.8rem;" href="cursor://anysphere.cursor-deeplink/mcp/install?name=agent-toolbox&amp;config=eyJjb21tYW5kIjoibnB4IiwiYXJncyI6WyIteSIsImdpdGh1Yjpjc25kcmRyZS9hZ2VudC10b29sYm94LW1jcCJdfQ%3D%3D">Add to Cursor</a>
+              <a class="btn btn-sec" style="padding:6px 10px;font-size:0.8rem;" href="vscode:mcp/install?%7B%22name%22%3A%22agent-toolbox%22%2C%22command%22%3A%22npx%22%2C%22args%22%3A%5B%22-y%22%2C%22github%3Acsndrdre%2Fagent-toolbox-mcp%22%5D%7D">Add to VS Code</a>
+              <button class="btn btn-sec" style="padding:6px 10px;font-size:0.8rem;" onclick="copyText(document.getElementById('mcpSnippet').textContent, this)">Copy JSON</button>
+            </div>
+          </div>
+          <pre id="mcpSnippet">{
   "mcpServers": {
     "agent-toolbox": {
       "command": "npx",
       "args": ["-y", "github:csndrdre/agent-toolbox-mcp"],
       "env": {
-        "AGENT_SUITE_API_KEY": "PASTE_YOUR_UNIFIED_KEY_HERE"
+        "AGENT_SUITE_API_KEY": "OPTIONAL_UNIFIED_KEY_OR_USE_FREE_DEMO"
       }
     }
   }
 }</pre>
+        </div>
       </div>
     </section>
 
