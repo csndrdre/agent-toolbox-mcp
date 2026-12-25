@@ -1,6 +1,12 @@
 # Agent Toolbox MCP — 45 Deterministic x402 v2 Micro-Tools for Claude, Cursor & AI Agents
 
+[![Glama MCP Server](https://glama.ai/mcp/servers/@csndrdre/agent-toolbox-mcp/badge)](https://glama.ai/mcp/servers/@csndrdre/agent-toolbox-mcp)
+
 **Live Interactive Storefront & Instant Checkout:** [https://csndrdre.github.io/agent-toolbox-mcp/](https://csndrdre.github.io/agent-toolbox-mcp/)
+
+## Try Online via Glama MCP
+
+Browse all 46 tool schemas, check the server quality score, or test the server online using [MCP Inspector](https://glama.ai/mcp/inspector) directly on the [Glama MCP Server listing](https://glama.ai/mcp/servers/@csndrdre/agent-toolbox-mcp) before installing locally.
 
 Zero-dependency Model Context Protocol (`stdio`) server giving **Claude Desktop**, **Cursor**, **Windsurf**, **Cline**, and **Antigravity** instant access to **45 live, deterministic, SSRF/XXE/ReDoS-hardened micro-tools** across 5 production APIs — unlocked with **one unified API key** or pay-per-call **x402 v2 USDC**:
 
