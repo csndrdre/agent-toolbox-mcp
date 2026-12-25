@@ -34,7 +34,7 @@ node agent-toolbox-mcp/bin/agent-toolbox-mcp.mjs
 
 ## Payment Modes (No Lock-In)
 1. **x402 v2 Per-Call Micropayments ($0.01–$0.02 USDC/call):** Works natively on **Base Mainnet** (`eip155:8453`) and **Solana Mainnet** via PayAI facilitator. When no API key is configured, any tool call returns the full x402 v2 `PAYMENT-REQUIRED` offer; pass `_x402_payment_signature` (or set `X402_PAYMENT_SIGNATURE`) to settle automatically.
-2. **Instant Self-Serve Base Mainnet USDC Pass:** Send `1+ USDC` (30d Starter) or `10+ USDC` (1yr Pro) on Base Mainnet to `0x314DA6322525A9fD545bA43f06c5e71fC32c061f` and claim your instant `X-API-Key` directly on any service homepage:
+2. **Instant Self-Serve Base Mainnet USDC Pass:** Send `1+ USDC` (30d Starter) or `10+ USDC` (1yr Pro) on Base Mainnet to `0xAe2FA2aFd29b4d080BcA71D19e956931be45d136` and claim your instant `X-API-Key` directly on any service homepage:
    - `https://agent-toolbox-api.onrender.com`
    - `https://agent-data-forge-api.onrender.com`
    - `https://csv-doctor-api-trib.onrender.com`

@@ -42,7 +42,7 @@ export const SERVICES = {
 
 export const PAYMENT_INFO = {
   protocols: ["x402 v2 (Base + Solana USDC)", "Base Mainnet USDC Instant Pass ($1 Starter / $10 Pro)", "PayPal ($10 Pro)", "RapidAPI"],
-  base_mainnet_usdc_pay_to: "0x314DA6322525A9fD545bA43f06c5e71fC32c061f",
+  base_mainnet_usdc_pay_to: "0xAe2FA2aFd29b4d080BcA71D19e956931be45d136",
   base_usdc_contract: "0x833589fCD6eDb6E08f4c7C32D4f71b54bdA02913",
   solana_mainnet_usdc_pay_to: "Bdtmoydvkpxjf3Prn87YAr9eCWc7b36DpnWWUrSPf2bp",
   solana_usdc_mint: "EPjFWdd5AufqSSqeM2qN1xzybapC8G4wEGGkZwyTDt1v",

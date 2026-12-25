@@ -74,7 +74,7 @@ test("MCP stdio server initializes, lists all 46 tools, handles 402 and API key 
     assert.equal(list.result.tools.length, 46);
 
     const payInfo = await mcp1.call(3, "tools/call", { name: "list_payment_options", arguments: {} });
-    assert.ok(payInfo.result.content[0].text.includes("0x314DA6322525A9fD545bA43f06c5e71fC32c061f"));
+    assert.ok(payInfo.result.content[0].text.includes("0xAe2FA2aFd29b4d080BcA71D19e956931be45d136"));
 
     const r402 = await mcp1.call(4, "tools/call", { name: "json_repair", arguments: { raw_text: "{a:1}" } });
     assert.equal(r402.result.isError, true);
