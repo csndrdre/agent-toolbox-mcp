@@ -1,0 +1,74 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" /><meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Deterministic Messy CSV &amp; TSV Cleaner REST API — CSV Doctor</title>
+  <meta name="description" content="Repair broken vendor CSV and TSV exports via REST API: encoding repair, delimiter sniffing, EU/US currency normalization, ISO-8601 dates, ragged-row recovery, deduplication, and PII redaction. $3/$10/$29 unified key or $0.01/call x402." />
+  <link rel="canonical" href="https://csndrdre.github.io/agent-toolbox-mcp/csv-cleaner-api.html" />
+  <meta property="og:title" content="Messy CSV &amp; TSV Cleaner REST API — CSV Doctor" />
+  <meta property="og:description" content="Sub-10ms deterministic API turning broken CSV/TSV files into clean RFC-4180 CSV + typed JSON with EU/US currency normalization and PII redaction." />
+  <meta property="og:image" content="https://csndrdre.github.io/agent-toolbox-mcp/og-card.svg" />
+  <meta name="twitter:card" content="summary_large_image" />
+  <style>
+    :root { --bg:#070b16; --card:#131c33; --border:#243254; --text:#eef3ff; --muted:#94a3c7; --accent:#38bdf8; --ok:#10b981; }
+    * { box-sizing:border-box; }
+    body { margin:0; font-family:Inter,system-ui,sans-serif; background:var(--bg); color:var(--text); line-height:1.6; }
+    .wrap { max-width:920px; margin:0 auto; padding:32px 20px 64px; }
+    a { color:var(--accent); text-decoration:none; }
+    .top { display:flex; justify-content:space-between; align-items:center; flex-wrap:wrap; gap:12px; padding-bottom:18px; border-bottom:1px solid var(--border); margin-bottom:28px; }
+    h1 { font-size:clamp(1.8rem,4vw,2.6rem); line-height:1.15; margin:0 0 12px; }
+    .lead { color:var(--muted); font-size:1.06rem; margin:0 0 24px; }
+    .cta { display:flex; flex-wrap:wrap; gap:10px; margin-bottom:28px; }
+    .btn { display:inline-block; padding:11px 18px; border-radius:9px; font-weight:700; text-decoration:none; }
+    .btn-p { background:linear-gradient(135deg,#fbbf24,#f59e0b); color:#111827; }
+    .btn-s { background:var(--card); border:1px solid var(--border); color:var(--text); }
+    .card { background:var(--card); border:1px solid var(--border); border-radius:14px; padding:20px; margin-bottom:18px; }
+    h2 { margin:0 0 10px; font-size:1.25rem; }
+    pre { background:#060912; border:1px solid var(--border); border-radius:8px; padding:14px; overflow-x:auto; color:#a7f3d0; font-size:12.5px; }
+    code { background:#1a2540; padding:2px 6px; border-radius:4px; color:#7dd3fc; font-size:0.9em; }
+    ul { color:var(--muted); padding-left:20px; }
+    li { margin:6px 0; }
+  </style>
+</head>
+<body>
+  <div class="wrap">
+    <div class="top">
+      <a href="./" style="font-weight:800;color:var(--text);">&larr; Agent Toolbox Suite (45 APIs)</a>
+      <div><a href="./#pricing">Unified Key ($3/$10/$29)</a> &middot; <a href="./#demo">Live Sandbox</a></div>
+    </div>
+    <h1>Deterministic Messy CSV &amp; TSV Cleaner REST API</h1>
+    <p class="lead">Vendor CSV exports fail ETL pipelines for the same 7 reasons: broken Windows-1252/UTF-8 BOM encodings, semicolon/pipe delimiters, EU vs US decimal separators (<code>1.234,50 €</code>), accounting negatives <code>(45.20)</code>, ambiguous dates, ragged rows, and leaked PII. <strong>CSV Doctor</strong> repairs all of them deterministically in under 10ms — zero LLM hallucinations.</p>
+    <div class="cta">
+      <a class="btn btn-p" href="./#pricing">Unlock CSV Doctor + 44 More Tools (From $3)</a>
+      <a class="btn btn-s" href="https://csv-doctor-api-trib.onrender.com/" target="_blank" rel="noopener">Try CSV Doctor Live</a>
+      <a class="btn btn-s" href="https://rapidapi.com/csndrdre/api/csv-doctor-api" target="_blank" rel="noopener">View on RapidAPI</a>
+    </div>
+    <div class="card">
+      <h2>What CSV Doctor Repairs Automatically</h2>
+      <ul>
+        <li><strong>Encoding &amp; Delimiter Auto-Detection:</strong> Repairs UTF-8 BOM, Latin-1, and Windows-1252 mojibake; auto-sniffs <code>,</code>, <code>;</code>, <code>\t</code>, and <code>|</code>.</li>
+        <li><strong>Financial &amp; Date Normalization:</strong> Parses <code>$1,234.50</code>, <code>1.234,50 €</code>, and <code>(45.20)</code> into typed floats; standardizes US/EU dates to ISO-8601.</li>
+        <li><strong>Row Hygiene &amp; PII Masking:</strong> Deduplicates rows, repairs ragged column widths, standardizes <code>snake_case</code>/<code>camelCase</code> headers, and optionally masks emails, phones, SSNs, and card numbers.</li>
+        <li><strong>Dual Output:</strong> Returns typed JSON records, inferred column schema, applied-fix audit trail, and clean RFC-4180 CSV.</li>
+      </ul>
+    </div>
+    <div class="card">
+      <h2>Quickstart (cURL &amp; Python)</h2>
+      <pre>curl -X POST https://csv-doctor-api-trib.onrender.com/v1/clean \
+  -H "Content-Type: application/json" \
+  -H "X-API-Key: YOUR_UNIFIED_KEY" \
+  -d '{
+    "csv_text": "First Name;Date;Amount (EUR);Email\nAlice;25/12/2026;1.234,50 €;alice@acme.io\nBob;01/02/2026;(45.20);bob@acme.io\n",
+    "date_order": "EU",
+    "header_style": "snake_case",
+    "redact_pii": true
+  }'</pre>
+      <p style="color:var(--muted);font-size:0.9rem;">Also supports raw file uploads via <code>POST /v1/clean/file</code> (up to 5 MB), fast schema inspection via <code>POST /v1/inspect</code>, pay-per-call x402 USDC (<code>$0.01/call</code>), and MCP tool names <code>csv_clean</code> &amp; <code>csv_inspect</code>.</p>
+    </div>
+    <div class="card">
+      <h2>Included in Your Unified All-45-Tools Key</h2>
+      <p style="color:var(--muted);margin:0;">One key unlocks CSV Doctor plus <strong>43 other developer &amp; AI-agent tools</strong>: <a href="./html-to-markdown-api.html">Page2MD HTML-to-Markdown</a>, <a href="./json-repair-sql-lint-api.html">JSON Repair &amp; SQL Linter</a>, <a href="./x402-mcp-tools.html">45-Tool MCP Server</a>, IBAN/VAT validators, TLS/DNS/SEO audits, and LogStruct.</p>
+    </div>
+  </div>
+</body>
+</html>

@@ -1,0 +1,63 @@
+# Agent Toolbox Suite — Complete 45-Tool Technical Reference (llms-full.txt)
+
+Storefront & Live Checkout: https://csndrdre.github.io/agent-toolbox-mcp/
+MCP Install: `npx -y github:csndrdre/agent-toolbox-mcp` (set `AGENT_SUITE_API_KEY` for all 45 tools)
+Authentication:
+  1. `X-API-Key: <unified-key>` ($3 Starter 30d | $10 Pro 1yr | $29 Agency 1yr 5x RPM via PayPal or $1/$10/$25 Base Mainnet USDC)
+  2. Official x402 v2 `PAYMENT-SIGNATURE` header (Base Mainnet `eip155:8453` or Solana Mainnet USDC via `https://facilitator.payai.network`)
+  3. RapidAPI (`X-RapidAPI-Key`) for CSV Doctor
+
+## Suite 1: Agent Toolbox (`https://agent-toolbox-api.onrender.com` — $0.005 USDC/call)
+1. `POST /v1/tools/json-repair` — Repair broken LLM JSON (fences, trailing commas, single quotes, unquoted keys, truncated braces).
+2. `POST /v1/tools/json-diff` — Deep JSON diff, RFC-6902 patch, and breaking-change detection.
+3. `POST /v1/tools/cron-schedule` — Parse 5-field cron expression and compute exact next N UTC timestamps.
+4. `POST /v1/tools/schema-validate` — Declarative JSON contract validator (types, required, enums, min/max, regex).
+5. `POST /v1/tools/text-diff` — Unified text diff, similarity ratio, and line delta counts.
+6. `POST /v1/tools/tls-inspect` — Live SSL/TLS certificate issuer, SANs, expiry days, TLS version & cipher.
+7. `POST /v1/tools/security-headers` — Audit HSTS, CSP, X-Frame-Options, Referrer-Policy & Permissions-Policy (A-F grade).
+8. `POST /v1/tools/seo-audit` — Webpage or raw HTML SEO audit (0-100 score, title/meta/H1/canonical/OG/alt).
+9. `POST /v1/tools/url-reachability` — Live HTTP status, hop-by-hop redirect chain, latency ms & content-type.
+10. `POST /v1/tools/tech-detect` — Detect CDN, hosting, server, frontend framework, CMS & payment SDKs.
+11. `POST /v1/tools/email-verify` — Syntax, disposable/role flags, typo suggestions & live DoH MX lookup.
+12. `POST /v1/tools/domain-mail-config` — MX, SPF & DMARC deliverability audit (0-100 score + fixes).
+13. `POST /v1/tools/pkg-vulns` — Google OSV.dev CVE vulnerability lookup (PyPI, npm, Go, crates.io, Maven).
+14. `POST /v1/tools/jwt-inspect` — Decode JWT header/claims, audit alg/exp security warnings & verify HS256.
+15. `POST /v1/tools/vin-decode` — ISO 3779 17-char VIN check digit validation + WMI region/year decode.
+16. `POST /v1/tools/qr-generate` — Pure-vector SVG QR code + base64 data URI generator.
+17. `POST /v1/tools/fx-convert` — Live European Central Bank (ECB) FX currency conversion via Frankfurter.
+18. `POST /v1/tools/hash-hmac` — SHA-256/512, BLAKE2b, MD5, HMAC-SHA256, Base64/58 & UUIDv4.
+19. `POST /v1/tools/x402-audit` — Probe any public URL for x402 v2 conformance & Bazaar discovery.
+20. `POST /v1/tools/prompt-guard` — LLM prompt-injection, leaked API key/token & PII scanner/redactor.
+
+## Suite 2: Agent Data Forge (`https://agent-data-forge-api.onrender.com` — $0.005 USDC/call)
+21. `POST /v1/tools/yaml-toml-convert` — Bidirectional YAML / TOML / JSON / .env / INI converter & linter.
+22. `POST /v1/tools/xml-to-json` — XXE-safe XML, RSS 2.0, Atom & SOAP parser to structured JSON.
+23. `POST /v1/tools/sql-format-lint` — SQL formatter, table/op extractor & Text-to-SQL safety linter.
+24. `POST /v1/tools/markdown-to-html` — GFM Markdown to XSS-sanitized HTML with anchor TOC & reading time.
+25. `POST /v1/tools/ics-calendar-parse` — RFC-5545 .ics parser & calendar invite generator.
+26. `POST /v1/tools/iban-bic-validate` — ISO 13616 IBAN Mod-97, SEPA flag & ISO 9362 BIC/SWIFT validator.
+27. `POST /v1/tools/vat-luhn-validate` — EU/UK/CH/NO VAT format & ISO 7812 Luhn checksum validator.
+28. `POST /v1/tools/invoice-calc` — Penny-exact Decimal invoice, VAT-inclusive/exclusive tax, discount & shipping math.
+29. `POST /v1/tools/phone-parse` — International E.164 phone parser & RFC-3966 tel URI normalizer.
+30. `POST /v1/tools/url-canonicalize` — Strip 35+ tracking params (`utm_*`, `fbclid`, `gclid`), decode IDN & flag homographs.
+31. `POST /v1/tools/dns-lookup` — Live Cloudflare DoH DNS resolver (A, AAAA, CNAME, MX, TXT, NS, SOA, CAA).
+32. `POST /v1/tools/cidr-subnet-calc` — IPv4/IPv6 CIDR network/broadcast/usable host ranges, membership & splits.
+33. `POST /v1/tools/robots-sitemap-inspect` — Fetch robots.txt & sitemap.xml + audit AI-crawler policies (GPTBot, ClaudeBot).
+34. `POST /v1/tools/semver-audit` — SemVer 2.0 comparison, upgrade risk classification & constraint matching.
+35. `POST /v1/tools/user-agent-parse` — User-Agent browser/OS/device/headless & AI-bot identification.
+36. `POST /v1/tools/evm-wallet-balance` — Live ETH + Native USDC balances on Base, Ethereum, Arbitrum & Optimism.
+37. `POST /v1/tools/solana-wallet-balance` — Live Solana Mainnet SOL + SPL USDC token balance.
+38. `POST /v1/tools/abi-calldata-decode` — EVM hex calldata decoder (ERC-20, ERC-721, EIP-3009 USDC, WETH).
+39. `POST /v1/tools/regex-test-explain` — ReDoS catastrophic-backtracking audit, safe regex match & named groups.
+40. `POST /v1/tools/rag-chunker` — Heading-aware, token-bounded overlapping document chunker for RAG.
+
+## Suite 3: CSV Doctor (`https://csv-doctor-api-trib.onrender.com` — $0.01 USDC/call)
+41. `POST /v1/clean` — Repair encoding, delimiters, EU/US currencies, accounting negatives, ISO dates, ragged rows, duplicates & PII.
+42. `POST /v1/inspect` — Fast CSV/TSV schema, delimiter, encoding & anomaly audit.
+
+## Suite 4: Page2MD (`https://page2md-api.onrender.com` — $0.01 USDC/call)
+43. `POST /v1/extract` — SSRF-hardened HTML/URL to clean GFM Markdown, structured JSON tables, links, metadata & token count.
+
+## Suite 5: LogStruct (`https://logstruct-api.onrender.com` — $0.01 USDC/call)
+44. `POST /v1/parse-logs` — Parse Nginx/Apache/Syslog/JSONL/key=value logs with error-rate & p95 latency summary.
+45. `POST /v1/extract-entities` — Extract money amounts, invoice IDs, emails, URLs, IPs, dates, UUIDs & masked cards.

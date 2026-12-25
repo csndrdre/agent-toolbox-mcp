@@ -1,8 +1,9 @@
 {
   "$schema": "https://static.modelcontextprotocol.io/schemas/2025-07-09/server.schema.json",
   "name": "io.github.csndrdre/agent-toolbox-mcp",
-  "description": "Zero-dependency MCP stdio server wrapping 45 deterministic x402 v2 micro-tools (JSON/YAML/SQL/CSV/HTML/ICS, IBAN/VAT/Invoice, DNS/TLS/SEO/Robots, Base & Solana USDC RPC, ABI decode, Prompt Guard, RAG chunking).",
-  "version": "1.0.0",
+  "description": "Zero-dependency MCP stdio server wrapping 45 deterministic x402 v2 micro-tools ($0.005-$0.01/call or one unified $3/$10/$29 key): JSON/YAML/SQL/CSV/HTML/ICS, IBAN/VAT/Invoice, DNS/TLS/SEO/Robots, Base & Solana USDC RPC, ABI decode, Prompt Guard, and RAG chunking.",
+  "version": "1.1.0",
+  "websiteUrl": "https://csndrdre.github.io/agent-toolbox-mcp/",
   "repository": {
     "url": "https://github.com/csndrdre/agent-toolbox-mcp",
     "source": "github"
@@ -11,7 +12,7 @@
     {
       "registry_name": "npm",
       "name": "agent-toolbox-mcp",
-      "version": "1.0.0",
+      "version": "1.1.0",
       "runtime": "node",
       "transport": {
         "type": "stdio"

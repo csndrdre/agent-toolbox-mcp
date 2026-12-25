@@ -1,0 +1,26 @@
+# Agent Toolbox Suite — 45 Deterministic Developer & AI-Agent Micro-APIs + MCP Server
+
+> Zero-bloat, SSRF/XXE/ReDoS-hardened deterministic REST APIs and zero-dependency Node.js MCP server (`npx -y github:csndrdre/agent-toolbox-mcp`).
+> Unlock all 45 tools across all 5 live services with one unified `X-API-Key` ($3 Starter 30d / $10 Pro 1yr / $29 Agency 1yr 5x RPM) or pay per call ($0.005–$0.01 USDC) via official x402 v2 on Base Mainnet & Solana Mainnet.
+
+## Storefront & Guides
+- Main Storefront & Interactive Sandbox: https://csndrdre.github.io/agent-toolbox-mcp/
+- Full 45-Tool Technical Spec: https://csndrdre.github.io/agent-toolbox-mcp/llms-full.txt
+- CSV/TSV Cleaner API Guide: https://csndrdre.github.io/agent-toolbox-mcp/csv-cleaner-api.html
+- HTML-to-Markdown RAG API Guide: https://csndrdre.github.io/agent-toolbox-mcp/html-to-markdown-api.html
+- LLM JSON Repair, SQL Linter & Prompt Guard Guide: https://csndrdre.github.io/agent-toolbox-mcp/json-repair-sql-lint-api.html
+- x402 v2 & MCP Integration Guide: https://csndrdre.github.io/agent-toolbox-mcp/x402-mcp-tools.html
+
+## Live Production API Services (45 Paid Endpoints)
+- Agent Toolbox (20 tools, $0.005/call): https://agent-toolbox-api.onrender.com (OpenAPI: /openapi.json, x402: /.well-known/x402, llms: /llms.txt)
+- Agent Data Forge (20 tools, $0.005/call): https://agent-data-forge-api.onrender.com (OpenAPI: /openapi.json, x402: /.well-known/x402, llms: /llms.txt)
+- CSV Doctor (2 tools, $0.01/call): https://csv-doctor-api-trib.onrender.com (OpenAPI: /openapi.json, RapidAPI: https://rapidapi.com/csndrdre/api/csv-doctor-api)
+- Page2MD (1 tool, $0.01/call): https://page2md-api.onrender.com (OpenAPI: /openapi.json, x402: /.well-known/x402)
+- LogStruct (2 tools, $0.01/call): https://logstruct-api.onrender.com (OpenAPI: /openapi.json, x402: /.well-known/x402)
+
+## Payment Rails
+- Unified Key Checkout (PayPal): https://csndrdre.github.io/agent-toolbox-mcp/#pricing
+- Base Mainnet USDC (eip155:8453) payTo: 0xAe2FA2aFd29b4d080BcA71D19e956931be45d136 (1+ USDC 30d / 10+ USDC 1yr / 25+ USDC Agency 5x RPM)
+- Solana Mainnet USDC payTo: Bdtmoydvkpxjf3Prn87YAr9eCWc7b36DpnWWUrSPf2bp
+- MCP Server (Glama Grade B): https://glama.ai/mcp/servers/csndrdre/agent-toolbox-mcp
+- GitHub Source: https://github.com/csndrdre/agent-toolbox-mcp

@@ -1,6 +1,7 @@
 # Agent Toolbox MCP — 45 Deterministic x402 v2 Micro-Tools for Claude, Cursor & AI Agents
 
-[![Glama MCP Server](https://glama.ai/mcp/servers/@csndrdre/agent-toolbox-mcp/badge)](https://glama.ai/mcp/servers/@csndrdre/agent-toolbox-mcp)
+[![Glama MCP Server](https://glama.ai/mcp/servers/csndrdre/agent-toolbox-mcp/badges/score.svg)](https://glama.ai/mcp/servers/csndrdre/agent-toolbox-mcp)
+[![License: MIT](https://img.shields.io/badge/License-MIT-blue.svg)](./LICENSE)
 
 **Live Interactive Storefront & Instant Checkout:** [https://csndrdre.github.io/agent-toolbox-mcp/](https://csndrdre.github.io/agent-toolbox-mcp/)
 
