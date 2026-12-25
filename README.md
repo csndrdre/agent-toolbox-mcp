@@ -2,6 +2,8 @@
 
 # Agent Toolbox MCP — 45 Deterministic x402 v2 Micro-Tools (MCP `2025-03-26` + Hosted Streamable HTTP)
 
+[![Indexed on TensorBlock MCP Index](https://mcp-index.tensorblock.co/v1/servers/github-csndrdre-agent-toolbox-mcp-44ce2507/badge.svg)](https://www.tensorblock.co/mcp/servers/github-csndrdre-agent-toolbox-mcp-44ce2507)
+
 [![Glama MCP Server](https://glama.ai/mcp/servers/csndrdre/agent-toolbox-mcp/badges/score.svg)](https://glama.ai/mcp/servers/csndrdre/agent-toolbox-mcp)
 [![Add to Claude](https://img.shields.io/badge/Add_to-Claude-D97757?style=flat-square&logo=claude&logoColor=white)](https://claude.ai/customize/connectors?modal=add-custom-connector&connectorName=Agent%20Toolbox&connectorUrl=https%3A%2F%2Fagent-toolbox-api.onrender.com%2Fmcp)
 [![Add to Cursor](https://img.shields.io/badge/Add_to-Cursor-1C1917?style=flat-square&logo=cursor&logoColor=white)](cursor://anysphere.cursor-deeplink/mcp/install?name=agent-toolbox&config=eyJjb21tYW5kIjoibnB4IiwiYXJncyI6WyIteSIsImdpdGh1Yjpjc25kcmRyZS9hZ2VudC10b29sYm94LW1jcCJdfQ%3D%3D)
