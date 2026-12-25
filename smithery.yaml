@@ -1,0 +1,32 @@
+startCommand:
+  type: stdio
+  configSchema:
+    type: object
+    properties:
+      AGENT_TOOLBOX_API_KEY:
+        type: string
+        description: Optional API key for agent-toolbox-api (omit to receive x402 v2 Base/Solana USDC offers)
+      AGENT_DATA_FORGE_API_KEY:
+        type: string
+        description: Optional API key for agent-data-forge-api
+      CSV_DOCTOR_API_KEY:
+        type: string
+        description: Optional API key for csv-doctor-api
+      PAGE2MD_API_KEY:
+        type: string
+        description: Optional API key for page2md-api
+      LOGSTRUCT_API_KEY:
+        type: string
+        description: Optional API key for logstruct-api
+  commandFunction: |-
+    (config) => ({
+      command: "node",
+      args: ["bin/agent-toolbox-mcp.mjs"],
+      env: {
+        ...(config.AGENT_TOOLBOX_API_KEY ? { AGENT_TOOLBOX_API_KEY: config.AGENT_TOOLBOX_API_KEY } : {}),
+        ...(config.AGENT_DATA_FORGE_API_KEY ? { AGENT_DATA_FORGE_API_KEY: config.AGENT_DATA_FORGE_API_KEY } : {}),
+        ...(config.CSV_DOCTOR_API_KEY ? { CSV_DOCTOR_API_KEY: config.CSV_DOCTOR_API_KEY } : {}),
+        ...(config.PAGE2MD_API_KEY ? { PAGE2MD_API_KEY: config.PAGE2MD_API_KEY } : {}),
+        ...(config.LOGSTRUCT_API_KEY ? { LOGSTRUCT_API_KEY: config.LOGSTRUCT_API_KEY } : {})
+      }
+    })
