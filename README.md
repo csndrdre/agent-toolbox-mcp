@@ -3,6 +3,7 @@
 # Agent Toolbox MCP — 45 Deterministic x402 v2 Micro-Tools (MCP `2025-03-26` + Hosted Streamable HTTP)
 
 [![Glama MCP Server](https://glama.ai/mcp/servers/csndrdre/agent-toolbox-mcp/badges/score.svg)](https://glama.ai/mcp/servers/csndrdre/agent-toolbox-mcp)
+[![Add to Claude](https://img.shields.io/badge/Add_to-Claude-D97757?style=flat-square&logo=claude&logoColor=white)](https://claude.ai/customize/connectors?modal=add-custom-connector&connectorName=Agent%20Toolbox&connectorUrl=https%3A%2F%2Fagent-toolbox-api.onrender.com%2Fmcp)
 [![Add to Cursor](https://img.shields.io/badge/Add_to-Cursor-1C1917?style=flat-square&logo=cursor&logoColor=white)](cursor://anysphere.cursor-deeplink/mcp/install?name=agent-toolbox&config=eyJjb21tYW5kIjoibnB4IiwiYXJncyI6WyIteSIsImdpdGh1Yjpjc25kcmRyZS9hZ2VudC10b29sYm94LW1jcCJdfQ%3D%3D)
 [![Add to VS Code](https://img.shields.io/badge/Add_to-VS_Code-007ACC?style=flat-square&logo=visualstudiocode&logoColor=white)](vscode:mcp/install?%7B%22name%22%3A%22agent-toolbox%22%2C%22command%22%3A%22npx%22%2C%22args%22%3A%5B%22-y%22%2C%22github%3Acsndrdre%2Fagent-toolbox-mcp%22%5D%7D)
 [![License: MIT](https://img.shields.io/badge/License-MIT-blue.svg?style=flat-square)](./LICENSE)

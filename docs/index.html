@@ -344,7 +344,10 @@
         <div class="box">
           <div style="display:flex;justify-content:space-between;align-items:center;margin-bottom:10px;gap:8px;flex-wrap:wrap;">
             <strong>Option A: Zero-Install Remote Streamable HTTP (<code>/mcp</code>)</strong>
-            <button class="btn btn-sec" style="padding:7px 12px;font-size:0.82rem;" onclick="copyText(document.getElementById('remoteMcpSnippet').textContent, this)">Copy Command</button>
+            <div style="display:flex;gap:6px;flex-wrap:wrap;">
+              <a class="btn btn-sec" style="padding:6px 10px;font-size:0.8rem;" href="https://claude.ai/customize/connectors?modal=add-custom-connector&amp;connectorName=Agent%20Toolbox&amp;connectorUrl=https%3A%2F%2Fagent-toolbox-api.onrender.com%2Fmcp" target="_blank" rel="noopener">Add to Claude</a>
+              <button class="btn btn-sec" style="padding:6px 10px;font-size:0.8rem;" onclick="copyText(document.getElementById('remoteMcpSnippet').textContent, this)">Copy Command</button>
+            </div>
           </div>
           <pre id="remoteMcpSnippet">claude mcp add --transport http agent-toolbox https://agent-toolbox-api.onrender.com/mcp
 claude mcp add --transport http csv-doctor https://csv-doctor-api-trib.onrender.com/mcp
