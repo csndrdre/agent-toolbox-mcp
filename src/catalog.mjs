@@ -1,10 +1,11 @@
 /**
  * Complete 45-tool catalog spanning all 5 live x402 v2 micro-API suites:
- *  - agent-toolbox-api (20 tools, $0.01 USDC/call)
- *  - agent-data-forge-api (20 tools, $0.01 USDC/call)
- *  - csv-doctor-api (2 tools, $0.02 USDC/call)
- *  - page2md-api (1 tool, $0.02 USDC/call)
- *  - logstruct-api (2 tools, $0.02 USDC/call)
+ *  - agent-toolbox-api (20 tools, $0.005 USDC/call)
+ *  - agent-data-forge-api (20 tools, $0.005 USDC/call)
+ *  - csv-doctor-api (2 tools, $0.01 USDC/call)
+ *  - page2md-api (1 tool, $0.01 USDC/call)
+ *  - logstruct-api (2 tools, $0.01 USDC/call)
+ *  One unified X-API-Key (AGENT_SUITE_API_KEY) unlocks all 45 tools across all 5 services.
  */
 
 export const SERVICES = {
@@ -12,36 +13,44 @@ export const SERVICES = {
     name: "agent-toolbox-api",
     baseUrl: process.env.AGENT_TOOLBOX_BASE_URL || "https://agent-toolbox-api.onrender.com",
     envKey: "AGENT_TOOLBOX_API_KEY",
-    priceUsd: "0.01",
+    priceUsd: "0.005",
   },
   forge: {
     name: "agent-data-forge-api",
     baseUrl: process.env.AGENT_DATA_FORGE_BASE_URL || "https://agent-data-forge-api.onrender.com",
     envKey: "AGENT_DATA_FORGE_API_KEY",
-    priceUsd: "0.01",
+    priceUsd: "0.005",
   },
   csv: {
     name: "csv-doctor-api",
     baseUrl: process.env.CSV_DOCTOR_BASE_URL || "https://csv-doctor-api-trib.onrender.com",
     envKey: "CSV_DOCTOR_API_KEY",
-    priceUsd: "0.02",
+    priceUsd: "0.01",
   },
   page2md: {
     name: "page2md-api",
     baseUrl: process.env.PAGE2MD_BASE_URL || "https://page2md-api.onrender.com",
     envKey: "PAGE2MD_API_KEY",
-    priceUsd: "0.02",
+    priceUsd: "0.01",
   },
   logstruct: {
     name: "logstruct-api",
     baseUrl: process.env.LOGSTRUCT_BASE_URL || "https://logstruct-api.onrender.com",
     envKey: "LOGSTRUCT_API_KEY",
-    priceUsd: "0.02",
+    priceUsd: "0.01",
   },
 };
 
 export const PAYMENT_INFO = {
-  protocols: ["x402 v2 (Base + Solana USDC)", "Base Mainnet USDC Instant Pass ($1 Starter / $10 Pro)", "PayPal ($10 Pro)", "RapidAPI"],
+  storefront_url: "https://csndrdre.github.io/agent-toolbox-mcp/",
+  unified_key_env: "AGENT_SUITE_API_KEY",
+  unified_scope: "One X-API-Key unlocks all 45 tools across all 5 services",
+  protocols: [
+    "x402 v2 ($0.005-$0.01/call Base + Solana USDC)",
+    "PayPal Instant All-45-Tools Pass ($3 Starter 30d / $10 Pro 1yr / $29 Agency 1yr 5x RPM)",
+    "Base Mainnet USDC Instant Pass ($1 Starter / $10 Pro / $25 Agency)",
+    "RapidAPI",
+  ],
   base_mainnet_usdc_pay_to: "0xAe2FA2aFd29b4d080BcA71D19e956931be45d136",
   base_usdc_contract: "0x833589fCD6eDb6E08f4c7C32D4f71b54bdA02913",
   solana_mainnet_usdc_pay_to: "Bdtmoydvkpxjf3Prn87YAr9eCWc7b36DpnWWUrSPf2bp",

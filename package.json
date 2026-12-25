@@ -1,6 +1,7 @@
 {
   "name": "agent-toolbox-mcp",
-  "version": "1.0.0",
+  "version": "1.1.0",
+  "homepage": "https://csndrdre.github.io/agent-toolbox-mcp/",
   "description": "Zero-dependency MCP stdio server giving Claude Desktop, Cursor, Windsurf, and AI agents instant access to 45 deterministic x402 v2 micro-tools (data, fintech, web/DNS, security, Web3, RAG).",
   "type": "module",
   "bin": {

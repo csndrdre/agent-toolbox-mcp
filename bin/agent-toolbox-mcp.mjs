@@ -8,13 +8,13 @@
 import readline from "node:readline";
 import { PAYMENT_INFO, SERVICES, TOOL_MAP, TOOLS } from "../src/catalog.mjs";
 
-const SERVER_INFO = { name: "agent-toolbox-mcp", version: "1.0.0" };
+const SERVER_INFO = { name: "agent-toolbox-mcp", version: "1.1.0" };
 const SUPPORTED_PROTOCOL = "2024-11-05";
 
 const META_TOOL = {
   name: "list_payment_options",
   description:
-    "Return Base Mainnet & Solana Mainnet USDC addresses, x402 v2 per-call pricing ($0.01-$0.02/call), instant $1/$10 Base USDC pass claim endpoints, and API key environment variable names for all 45 tools.",
+    "Return unified All-45-Tools checkout ($3 Starter / $10 Pro / $29 Agency at https://csndrdre.github.io/agent-toolbox-mcp/), Base & Solana USDC x402 v2 per-call pricing ($0.005-$0.01/call), and AGENT_SUITE_API_KEY setup.",
   inputSchema: { type: "object", properties: {}, required: [] },
 };
 
@@ -55,7 +55,15 @@ async function handleToolCall(name, args = {}) {
     Accept: "application/json",
     "User-Agent": "agent-toolbox-mcp/1.0.0",
   };
-  const apiKey = process.env[svc.envKey] || process.env.AGENT_SUITE_API_KEY || "";
+  const apiKey =
+    process.env[svc.envKey] ||
+    process.env.AGENT_SUITE_API_KEY ||
+    process.env.AGENT_TOOLBOX_API_KEY ||
+    process.env.AGENT_DATA_FORGE_API_KEY ||
+    process.env.CSV_DOCTOR_API_KEY ||
+    process.env.PAGE2MD_API_KEY ||
+    process.env.LOGSTRUCT_API_KEY ||
+    "";
   if (apiKey) {
     headers["X-API-Key"] = apiKey;
   }
@@ -97,11 +105,11 @@ async function handleToolCall(name, args = {}) {
           text: JSON.stringify(
             {
               status: 402,
-              message: `Payment Required ($${svc.priceUsd} USDC via x402 v2, or set ${svc.envKey} / claim an instant Base USDC pass at ${svc.baseUrl}).`,
+              message: `Payment Required ($${svc.priceUsd} USDC via x402 v2, or unlock ALL 45 tools with one key ($3/$10/$29) at https://csndrdre.github.io/agent-toolbox-mcp/ and set AGENT_SUITE_API_KEY).`,
               endpoint: targetUrl,
               payment_required_header: payHeader,
               x402_offer: parsed,
-              self_serve_pass_url: svc.baseUrl,
+              self_serve_pass_url: "https://csndrdre.github.io/agent-toolbox-mcp/",
             },
             null,
             2
