@@ -3,9 +3,15 @@
 Storefront & Live Checkout: https://csndrdre.github.io/agent-toolbox-mcp/
 MCP Install: `npx -y github:csndrdre/agent-toolbox-mcp` (set `AGENT_SUITE_API_KEY` for all 45 tools)
 Authentication:
-  1. `X-API-Key: <unified-key>` ($3 Starter 30d | $10 Pro 1yr | $29 Agency 1yr 5x RPM via PayPal or $1/$10/$25 Base Mainnet USDC)
+  1. `X-API-Key: <unified-key>` or `Authorization: Bearer <unified-key>` ($3 Starter 30d | $10 Pro 1yr | $29 Agency 1yr 5x RPM via PayPal or $1/$10/$25 Base Mainnet USDC)
   2. Official x402 v2 `PAYMENT-SIGNATURE` header (Base Mainnet `eip155:8453` or Solana Mainnet USDC via `https://facilitator.payai.network`)
-  3. RapidAPI (`X-RapidAPI-Key`) for CSV Doctor
+  3. RapidAPI (`X-RapidAPI-Key`) on all 5 public Hub listings:
+     - Agent Toolbox: https://rapidapi.com/csndrdre/api/agent-toolbox-20-in-1-developer-ai-agent-api
+     - Agent Data Forge: https://rapidapi.com/csndrdre/api/agent-data-forge-20-in-1-fintech-format-web3-api
+     - CSV Doctor: https://rapidapi.com/csndrdre/api/csv-doctor-api
+     - Page2MD: https://rapidapi.com/csndrdre/api/page2md-html-webpage-to-llm-markdown-api
+     - LogStruct: https://rapidapi.com/csndrdre/api/logstruct-server-log-parser-entity-extractor-api
+  4. Hosted Streamable HTTP MCP (`POST /mcp`, MCP `2025-03-26`) on all 5 Render base URLs
 
 ## Suite 1: Agent Toolbox (`https://agent-toolbox-api.onrender.com` — $0.005 USDC/call)
 1. `POST /v1/tools/json-repair` — Repair broken LLM JSON (fences, trailing commas, single quotes, unquoted keys, truncated braces).

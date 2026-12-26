@@ -81,6 +81,12 @@ Leave `AGENT_SUITE_API_KEY` empty to test **12 flagship tools for free** via `de
    - **Agency Pass — `$29` one-time (1 full year · `5x` RPM):** High-volume rate limits across all 45 tools
 3. **x402 v2 Per-Call Micropayments (`$0.005–$0.01` USDC/call):** Official verify-before-settle (failed `4xx`/`5xx` calls are **never charged**) on **Base Mainnet** (`eip155:8453`) & **Solana Mainnet** via PayAI facilitator.
 4. **Instant Base Mainnet USDC Pass:** Send `1+ USDC` (30d Starter), `10+ USDC` (1yr Pro), or `25+ USDC` (1yr Agency `5x` RPM) to `0xAe2FA2aFd29b4d080BcA71D19e956931be45d136` and claim your unified key on the storefront.
+5. **RapidAPI Hub (All 5 APIs Live — Free 100/mo Basic + `$9.99/mo` Pro):**
+   - [Agent Toolbox (20 Tools)](https://rapidapi.com/csndrdre/api/agent-toolbox-20-in-1-developer-ai-agent-api)
+   - [Agent Data Forge (20 Tools)](https://rapidapi.com/csndrdre/api/agent-data-forge-20-in-1-fintech-format-web3-api)
+   - [CSV Doctor](https://rapidapi.com/csndrdre/api/csv-doctor-api)
+   - [Page2MD](https://rapidapi.com/csndrdre/api/page2md-html-webpage-to-llm-markdown-api)
+   - [LogStruct](https://rapidapi.com/csndrdre/api/logstruct-server-log-parser-entity-extractor-api)
 
 ## Run Tests
 ```bash

@@ -12,11 +12,11 @@
 - x402 v2 & MCP Integration Guide: https://csndrdre.github.io/agent-toolbox-mcp/x402-mcp-tools.html
 
 ## Live Production API Services (45 Paid Endpoints)
-- Agent Toolbox (20 tools, $0.005/call): https://agent-toolbox-api.onrender.com (OpenAPI: /openapi.json, x402: /.well-known/x402, llms: /llms.txt)
-- Agent Data Forge (20 tools, $0.005/call): https://agent-data-forge-api.onrender.com (OpenAPI: /openapi.json, x402: /.well-known/x402, llms: /llms.txt)
-- CSV Doctor (2 tools, $0.01/call): https://csv-doctor-api-trib.onrender.com (OpenAPI: /openapi.json, RapidAPI: https://rapidapi.com/csndrdre/api/csv-doctor-api)
-- Page2MD (1 tool, $0.01/call): https://page2md-api.onrender.com (OpenAPI: /openapi.json, x402: /.well-known/x402)
-- LogStruct (2 tools, $0.01/call): https://logstruct-api.onrender.com (OpenAPI: /openapi.json, x402: /.well-known/x402)
+- Agent Toolbox (20 tools, $0.005/call): https://agent-toolbox-api.onrender.com (OpenAPI: /openapi.json, MCP: /mcp, x402: /.well-known/x402, RapidAPI: https://rapidapi.com/csndrdre/api/agent-toolbox-20-in-1-developer-ai-agent-api)
+- Agent Data Forge (20 tools, $0.005/call): https://agent-data-forge-api.onrender.com (OpenAPI: /openapi.json, MCP: /mcp, x402: /.well-known/x402, RapidAPI: https://rapidapi.com/csndrdre/api/agent-data-forge-20-in-1-fintech-format-web3-api)
+- CSV Doctor (2 tools, $0.01/call): https://csv-doctor-api-trib.onrender.com (OpenAPI: /openapi.json, MCP: /mcp, x402: /.well-known/x402, RapidAPI: https://rapidapi.com/csndrdre/api/csv-doctor-api)
+- Page2MD (1 tool, $0.01/call): https://page2md-api.onrender.com (OpenAPI: /openapi.json, MCP: /mcp, x402: /.well-known/x402, RapidAPI: https://rapidapi.com/csndrdre/api/page2md-html-webpage-to-llm-markdown-api)
+- LogStruct (2 tools, $0.01/call): https://logstruct-api.onrender.com (OpenAPI: /openapi.json, MCP: /mcp, x402: /.well-known/x402, RapidAPI: https://rapidapi.com/csndrdre/api/logstruct-server-log-parser-entity-extractor-api)
 
 ## Payment Rails
 - Unified Key Checkout (PayPal): https://csndrdre.github.io/agent-toolbox-mcp/#pricing
