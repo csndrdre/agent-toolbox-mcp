@@ -30,6 +30,46 @@
     ]
   }
   </script>
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "FAQPage",
+    "mainEntity": [
+      {
+        "@type": "Question",
+        "name": "Does one API key unlock all 45 tools across all 5 APIs and MCP?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "Yes. A single Starter ($3), Pro ($10/yr), or Agency ($29/yr) key authenticates all 45 endpoints across Agent Toolbox, Agent Data Forge, CSV Doctor, Page2MD, and LogStruct, as well as the hosted /mcp Streamable HTTP endpoints and the local stdio MCP server."
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "Can AI agents pay per request without creating an account?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "Yes. Every tool natively supports x402 v2 micropayments ($0.005 or $0.01 USDC/call on Base Mainnet or Solana) and is listed on vAPI Call (0% fee) and RapidAPI Hub (100 free calls/month per API)."
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "Are these deterministic utilities or LLM wrappers? Do you store my payloads?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "All 45 tools are 100% deterministic pure-Python algorithms (zero LLM calls, zero hallucinations, predictable sub-second execution) and process payloads strictly in memory with zero database logging or payload retention."
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "How do I connect Agent Toolbox to Claude, Cursor, or VS Code?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "Connect in one command using either remote Streamable HTTP (claude mcp add --transport http agent-toolbox https://agent-toolbox-api.onrender.com/mcp) or local stdio via npx -y github:csndrdre/agent-toolbox-mcp. Twelve demo tools work immediately without an API key."
+        }
+      }
+    ]
+  }
+  </script>
   <style>
     :root {
       --bg: #070b16;
@@ -401,6 +441,31 @@ claude mcp add --transport http logstruct https://logstruct-api.onrender.com/mcp
           <p style="color:var(--muted);font-size:0.9rem;">Deterministic, zero-hallucination Python pipelines for broken vendor exports, EU/US currencies, PII masking, and RAG chunking — delivered with unit tests.</p>
           <p style="margin:10px 0 14px;"><strong>Fixed packages:</strong> $10 Quick Fix &middot; $25 Production Pipeline</p>
           <a class="btn btn-sec" href="https://github.com/csndrdre" target="_blank" rel="noopener">Explore Open-Source Repos on GitHub &rarr;</a>
+        </div>
+      </div>
+    </section>
+
+    <section id="faq">
+      <div class="sec-head">
+        <h2>Frequently Asked Questions</h2>
+        <p>Transparent pricing, zero payload retention, and instant integration across REST, RapidAPI, x402, and MCP.</p>
+      </div>
+      <div class="rail-grid">
+        <div class="box">
+          <h3>Does one API key unlock all 45 tools?</h3>
+          <p style="color:var(--muted);font-size:0.9rem;margin:0;">Yes. One Starter ($3), Pro ($10/yr), or Agency ($29/yr) key works across all 5 live Render REST APIs, all 5 hosted <code>/mcp</code> endpoints, and the local <code>stdio</code> MCP server — no subscriptions or seat caps.</p>
+        </div>
+        <div class="box">
+          <h3>Direct Pass vs. RapidAPI vs. x402 Per-Call?</h3>
+          <p style="color:var(--muted);font-size:0.9rem;margin:0;">Use a <strong>Direct Pass</strong> for lowest flat annual cost ($10/yr for all 45 tools), <strong>RapidAPI Hub</strong> for 100 free calls/mo per API + unified enterprise billing, or <strong>x402 v2 / vAPI Call</strong> for zero-signup $0.005–$0.01 USDC autonomous agent calls.</p>
+        </div>
+        <div class="box">
+          <h3>Are payloads logged or sent to third-party LLMs?</h3>
+          <p style="color:var(--muted);font-size:0.9rem;margin:0;">Never. Every tool runs deterministic pure-Python logic in memory with zero LLM wrapper calls, zero prompt leakage, and zero request-body storage.</p>
+        </div>
+        <div class="box">
+          <h3>Need batch crawling or self-hosted Docker?</h3>
+          <p style="color:var(--muted);font-size:0.9rem;margin:0;">All 5 microservice repositories are MIT-licensed on GitHub with production Dockerfiles, plus dedicated Pay-Per-Event batch extractors for high-volume RAG Markdown and B2B domain audits.</p>
         </div>
       </div>
     </section>
