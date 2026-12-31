@@ -6,6 +6,8 @@
 ## Storefront, Guides & Digital Kits
 - Main Storefront & Interactive Sandbox: https://csndrdre.github.io/agent-toolbox-mcp/
 - Self-Hosted AI Guardrails + n8n Kit ($19 on Gumroad): https://9651925535239.gumroad.com/l/ai-guardrails-selfhost-kit
+- FastAPI + PayPal Checkout & RapidAPI Starter Kit ($29 on Gumroad): https://9651925535239.gumroad.com/l/fastapi-paypal-monetization-kit
+- B2B Lead Audit, Remote Tech Jobs & CRM CSV Pack ($15 on Gumroad): https://9651925535239.gumroad.com/l/b2b-lead-jobs-automation-pack
 - Full Technical Spec: https://csndrdre.github.io/agent-toolbox-mcp/llms-full.txt
 - CSV/TSV Cleaner API Guide: https://csndrdre.github.io/agent-toolbox-mcp/csv-cleaner-api.html
 - HTML-to-Markdown RAG API Guide: https://csndrdre.github.io/agent-toolbox-mcp/html-to-markdown-api.html
@@ -23,7 +25,8 @@
 - RAG Webpage to Markdown: https://apify.com/csndrdre/rag-webpage-to-markdown
 - B2B Domain Intelligence Auditor: https://apify.com/csndrdre/domain-b2b-intel-auditor
 - ATS Tech Jobs Aggregator: https://apify.com/csndrdre/ats-tech-jobs-aggregator
-- All Actors: https://apify.com/csndrdre
+- Website Sitemap, Broken Links, SEO & AI-Crawler Auditor: https://apify.com/csndrdre/sitemap-seo-ai-auditor
+- All 4 Actors: https://apify.com/csndrdre
 
 ## Payment Rails (100% Fiat — PayPal, Card & Bank Transfer)
 - Instant Unified Key Checkout (PayPal): https://csndrdre.github.io/agent-toolbox-mcp/#pricing
