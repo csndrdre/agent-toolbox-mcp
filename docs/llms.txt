@@ -1,27 +1,34 @@
-# Agent Toolbox Suite — 51 Deterministic Developer, AI-Agent & Edge Micro-APIs + MCP Server
+# Agent Toolbox Suite — 51 Deterministic Developer & AI-Agent Micro-APIs + Self-Hosted Kits
 
-> Zero-bloat, SSRF/XXE/ReDoS-hardened deterministic REST APIs (including 0ms cold-start Cloudflare Workers Edge) and zero-dependency Node.js MCP server (`npx -y github:csndrdre/agent-toolbox-mcp`).
-> Unlock all 51 tools across all 6 live services with one unified `X-API-Key` ($3 Starter 30d / $10 Pro 1yr / $29 Agency 1yr 5x RPM) or pay per call ($0.003–$0.01 USDC) via official x402 v2 on Base Mainnet & Solana Mainnet.
+> Zero-bloat, SSRF/XXE/ReDoS-hardened deterministic REST APIs (including 0ms cold-start Cloudflare Workers Edge), cloud Apify Actors, self-hosted Docker/n8n kits, and a zero-dependency Node.js MCP server (`npx -y github:csndrdre/agent-toolbox-mcp`).
+> Unlock all 51 tools across all 6 live cloud services with one unified `X-API-Key` via instant PayPal Checkout ($3 Starter 30d / $10 Pro 1yr / $29 Agency 1yr 5x RPM), RapidAPI Hub subscriptions (Card/PayPal), or SEPA/IBAN Bank Invoice.
 
-## Storefront & Guides
+## Storefront, Guides & Digital Kits
 - Main Storefront & Interactive Sandbox: https://csndrdre.github.io/agent-toolbox-mcp/
-- Full 45-Tool Technical Spec: https://csndrdre.github.io/agent-toolbox-mcp/llms-full.txt
+- Self-Hosted AI Guardrails + n8n Kit ($19 on Gumroad): https://9651925535239.gumroad.com/l/ai-guardrails-selfhost-kit
+- Full Technical Spec: https://csndrdre.github.io/agent-toolbox-mcp/llms-full.txt
 - CSV/TSV Cleaner API Guide: https://csndrdre.github.io/agent-toolbox-mcp/csv-cleaner-api.html
 - HTML-to-Markdown RAG API Guide: https://csndrdre.github.io/agent-toolbox-mcp/html-to-markdown-api.html
 - LLM JSON Repair, SQL Linter & Prompt Guard Guide: https://csndrdre.github.io/agent-toolbox-mcp/json-repair-sql-lint-api.html
-- x402 v2 & MCP Integration Guide: https://csndrdre.github.io/agent-toolbox-mcp/x402-mcp-tools.html
 
-## Live Production API Services (51 Paid Endpoints Across 6 Suites)
-- Agent Edge API — Cloudflare Workers 0ms Cold Start (6 tools, $0.003–$0.005/call): https://agent-edge-api.csndrdre.workers.dev (OpenAPI: /openapi.json, MCP: /mcp, x402: /.well-known/x402, vAPI Call: `agent-edge-api-zero-cold-start`, RapidAPI: https://rapidapi.com/csndrdre/api/agent-edge-api-zero-cold-start-guardrails-ats-jobs)
-- Agent Toolbox (20 tools, $0.005/call): https://agent-toolbox-api.onrender.com (OpenAPI: /openapi.json, MCP: /mcp, x402: /.well-known/x402, RapidAPI: https://rapidapi.com/csndrdre/api/agent-toolbox-20-in-1-developer-ai-agent-api)
-- Agent Data Forge (20 tools, $0.005/call): https://agent-data-forge-api.onrender.com (OpenAPI: /openapi.json, MCP: /mcp, x402: /.well-known/x402, RapidAPI: https://rapidapi.com/csndrdre/api/agent-data-forge-20-in-1-fintech-format-web3-api)
-- CSV Doctor (2 tools, $0.01/call): https://csv-doctor-api-trib.onrender.com (OpenAPI: /openapi.json, MCP: /mcp, x402: /.well-known/x402, RapidAPI: https://rapidapi.com/csndrdre/api/csv-doctor-api)
-- Page2MD (1 tool, $0.01/call): https://page2md-api.onrender.com (OpenAPI: /openapi.json, MCP: /mcp, x402: /.well-known/x402, RapidAPI: https://rapidapi.com/csndrdre/api/page2md-html-webpage-to-llm-markdown-api)
-- LogStruct (2 tools, $0.01/call): https://logstruct-api.onrender.com (OpenAPI: /openapi.json, MCP: /mcp, x402: /.well-known/x402, RapidAPI: https://rapidapi.com/csndrdre/api/logstruct-server-log-parser-entity-extractor-api)
+## Live Production API Services (51 Endpoints Across 6 Cloud Suites)
+- Agent Edge API — Cloudflare Workers 0ms Cold Start (6 tools): https://agent-edge-api.csndrdre.workers.dev (OpenAPI: /openapi.json, MCP: /mcp, RapidAPI: https://rapidapi.com/csndrdre/api/agent-edge-api-zero-cold-start-guardrails-ats-jobs)
+- Agent Toolbox (20 tools): https://agent-toolbox-api.onrender.com (OpenAPI: /openapi.json, MCP: /mcp, RapidAPI: https://rapidapi.com/csndrdre/api/agent-toolbox-20-in-1-developer-ai-agent-api)
+- Agent Data Forge (20 tools): https://agent-data-forge-api.onrender.com (OpenAPI: /openapi.json, MCP: /mcp, RapidAPI: https://rapidapi.com/csndrdre/api/agent-data-forge-20-in-1-fintech-format-web3-api)
+- CSV Doctor (2 tools): https://csv-doctor-api-trib.onrender.com (OpenAPI: /openapi.json, MCP: /mcp, RapidAPI: https://rapidapi.com/csndrdre/api/csv-doctor-api)
+- Page2MD (1 tool): https://page2md-api.onrender.com (OpenAPI: /openapi.json, MCP: /mcp, RapidAPI: https://rapidapi.com/csndrdre/api/page2md-html-webpage-to-llm-markdown-api)
+- LogStruct (2 tools): https://logstruct-api.onrender.com (OpenAPI: /openapi.json, MCP: /mcp, RapidAPI: https://rapidapi.com/csndrdre/api/logstruct-server-log-parser-entity-extractor-api)
 
-## Payment Rails
-- Unified Key Checkout (PayPal): https://csndrdre.github.io/agent-toolbox-mcp/#pricing
-- Base Mainnet USDC (eip155:8453) payTo: 0xAe2FA2aFd29b4d080BcA71D19e956931be45d136 (1+ USDC 30d / 10+ USDC 1yr / 25+ USDC Agency 5x RPM)
-- Solana Mainnet USDC payTo: Bdtmoydvkpxjf3Prn87YAr9eCWc7b36DpnWWUrSPf2bp
+## Cloud Automation Actors (Apify Store)
+- RAG Webpage to Markdown: https://apify.com/csndrdre/rag-webpage-to-markdown
+- B2B Domain Intelligence Auditor: https://apify.com/csndrdre/domain-b2b-intel-auditor
+- ATS Tech Jobs Aggregator: https://apify.com/csndrdre/ats-tech-jobs-aggregator
+- All Actors: https://apify.com/csndrdre
+
+## Payment Rails (100% Fiat — PayPal, Card & Bank Transfer)
+- Instant Unified Key Checkout (PayPal): https://csndrdre.github.io/agent-toolbox-mcp/#pricing
+- Monthly Subscriptions (Card / PayPal): RapidAPI Hub links above
+- Digital Products (Card / PayPal -> Bank): Gumroad storefront above
+- Fixed-Price B2B Engineering & Bank/SEPA Invoices ($49 / $99 / $149): mailto:csndrdre@gmail.com
 - MCP Server (Glama Grade B): https://glama.ai/mcp/servers/csndrdre/agent-toolbox-mcp
 - GitHub Source: https://github.com/csndrdre/agent-toolbox-mcp
