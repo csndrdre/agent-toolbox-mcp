@@ -1,7 +1,7 @@
-# Agent Toolbox Suite — 45 Deterministic Developer & AI-Agent Micro-APIs + MCP Server
+# Agent Toolbox Suite — 51 Deterministic Developer, AI-Agent & Edge Micro-APIs + MCP Server
 
-> Zero-bloat, SSRF/XXE/ReDoS-hardened deterministic REST APIs and zero-dependency Node.js MCP server (`npx -y github:csndrdre/agent-toolbox-mcp`).
-> Unlock all 45 tools across all 5 live services with one unified `X-API-Key` ($3 Starter 30d / $10 Pro 1yr / $29 Agency 1yr 5x RPM) or pay per call ($0.005–$0.01 USDC) via official x402 v2 on Base Mainnet & Solana Mainnet.
+> Zero-bloat, SSRF/XXE/ReDoS-hardened deterministic REST APIs (including 0ms cold-start Cloudflare Workers Edge) and zero-dependency Node.js MCP server (`npx -y github:csndrdre/agent-toolbox-mcp`).
+> Unlock all 51 tools across all 6 live services with one unified `X-API-Key` ($3 Starter 30d / $10 Pro 1yr / $29 Agency 1yr 5x RPM) or pay per call ($0.003–$0.01 USDC) via official x402 v2 on Base Mainnet & Solana Mainnet.
 
 ## Storefront & Guides
 - Main Storefront & Interactive Sandbox: https://csndrdre.github.io/agent-toolbox-mcp/
@@ -11,7 +11,8 @@
 - LLM JSON Repair, SQL Linter & Prompt Guard Guide: https://csndrdre.github.io/agent-toolbox-mcp/json-repair-sql-lint-api.html
 - x402 v2 & MCP Integration Guide: https://csndrdre.github.io/agent-toolbox-mcp/x402-mcp-tools.html
 
-## Live Production API Services (45 Paid Endpoints)
+## Live Production API Services (51 Paid Endpoints Across 6 Suites)
+- Agent Edge API — Cloudflare Workers 0ms Cold Start (6 tools, $0.003–$0.005/call): https://agent-edge-api.csndrdre.workers.dev (OpenAPI: /openapi.json, MCP: /mcp, x402: /.well-known/x402, vAPI Call: `agent-edge-api-zero-cold-start`, RapidAPI: https://rapidapi.com/csndrdre/api/agent-edge-api-zero-cold-start-guardrails-ats-jobs)
 - Agent Toolbox (20 tools, $0.005/call): https://agent-toolbox-api.onrender.com (OpenAPI: /openapi.json, MCP: /mcp, x402: /.well-known/x402, RapidAPI: https://rapidapi.com/csndrdre/api/agent-toolbox-20-in-1-developer-ai-agent-api)
 - Agent Data Forge (20 tools, $0.005/call): https://agent-data-forge-api.onrender.com (OpenAPI: /openapi.json, MCP: /mcp, x402: /.well-known/x402, RapidAPI: https://rapidapi.com/csndrdre/api/agent-data-forge-20-in-1-fintech-format-web3-api)
 - CSV Doctor (2 tools, $0.01/call): https://csv-doctor-api-trib.onrender.com (OpenAPI: /openapi.json, MCP: /mcp, x402: /.well-known/x402, RapidAPI: https://rapidapi.com/csndrdre/api/csv-doctor-api)
